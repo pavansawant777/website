@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Coffee Cafe</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                Coffee Cafe
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">
+                            Menu
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                   <a class="nav-link" href="dashboard.html">
+                    Dashboard
+                      </a>
+                     </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    
+
+    <section class="menu py-5">
+
+        <div class="container">
+
+            <h1 class="text-center mb-5">
+                Our Menu
+            </h1>
+
+            <div class="row">
+
+                <!-- Coffee -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600"
+                            alt="Coffee">
+
+                        <div class="card-body">
+
+                            <h4 class="card-title">Coffee</h4>
+
+                            <p class="card-text">
+                                Fresh hot coffee with rich flavor.
+                            </p>
+
+                            <h5>₹120</h5>
+
+                            <button class="btn btn-dark mt-3"
+    onclick="orderItem('Coffee',120)">
+    Order Now
+</button>
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=600"
+                            alt="Cappuccino">
+
+                        <div class="card-body">
+
+                            <h4 class="card-title">Cappuccino</h4>
+
+                            <p class="card-text">
+                                Creamy coffee with rich foam.
+                            </p>
+
+                            <h5>₹180</h5>
+
+                            <button class="btn btn-dark mt-3"
+                             onclick="orderItem('Cappuccino',180)">
+                             Order Now
+                             </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Espresso -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600"
+                            alt="Espresso">
+
+                        <div class="card-body">
+
+                            <h4 class="card-title">Espresso</h4>
+
+                            <p class="card-text">
+                                Strong black coffee shot.
+                            </p>
+
+                            <h5>₹140</h5>
+                            <button class="btn btn-dark mt-3"
+                               onclick="orderItem('Espresso',140)">
+                                  Order Now
+                                     </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Latte -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
+                            alt="Latte">
+
+                        <div class="card-body">
+
+                            <h4 class="card-title">Latte</h4>
+
+                            <p class="card-text">
+                                Smooth coffee with steamed milk.
+                            </p>
+
+                            <h5>₹200</h5>
+                            <button class="btn btn-dark mt-3"
+                              onclick="orderItem('Latte',200)">
+                               Order Now
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Mocha -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600"
+                            alt="Mocha">
+
+                        <div class="card-body">
+
+                            <h4 class="card-title">Mocha</h4>
+
+                            <p class="card-text">
+                                Chocolate flavored creamy coffee.
+                            </p>
+
+                            <h5>₹220</h5>
+                            <button class="btn btn-dark mt-3"
+                              onclick="orderItem('Mocha',220)">
+                                  Order Now
+                                 </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Cold Coffee -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600"
+                            alt="Cold Coffee">
+
+                        <div class="card-body">
+
+                            <h4 class="card-title">Cold Coffee</h4>
+
+                            <p class="card-text">
+                                Chilled creamy cold coffee.
+                            </p>
+
+                            <h5>₹190</h5>
+                            <button class="btn btn-dark mt-3"
+                             onclick="orderItem('Cold Coffee',190)">
+                                   Order Now
+                                  </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Pizza -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
+                            alt="Pizza">
+
+                        <div class="card-body">
+
+                            <h4 class="card-title">Margherita Pizza</h4>
+
+                            <p class="card-text">
+                                Cheesy delicious pizza with toppings.
+                            </p>
+
+                            <h5>₹299</h5>
+
+                            <button class="btn btn-dark mt-3"
+                               onclick="orderItem('Pizza',299)">
+                                        Order Now
+                                   </button>
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Burger -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+                            alt="Burger">
+
+                        <div class="card-body">
+
+                            <h4 class="card-title">Cheese Burger</h4>
+
+                            <p class="card-text">
+                                Juicy grilled burger with cheese.
+                            </p>
+
+                            <h5>₹199</h5>
+
+                            <button class="btn btn-dark mt-3"
+                               onclick="orderItem('Burger',199)">
+                                  Order Now
+                                 </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Pasta -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600"
+                            alt="Pasta">
+
+                        <div class="card-body">
+
+                            <h4 class="card-title">White Sauce Pasta</h4>
+
+                            <p class="card-text">
+                                Creamy white sauce pasta.
+                            </p>
+
+                            <h5>₹249</h5>
+                            <button class="btn btn-dark mt-3"
+                            onclick="orderItem('Pasta',249)">
+                                Order Now
+                               </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Sandwich -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600"
+                            alt="Sandwich">
+
+                        <div class="card-body">
+
+                            <h4 class="card-title">Veg Sandwich</h4>
+
+                            <p class="card-text">
+                                Fresh grilled veg sandwich.
+                            </p>
+
+                            <h5>₹149</h5>
+                            <button class="btn btn-dark mt-3"
+                            onclick="orderItem('Veg Sandwich',149)">
+                                  Order Now
+                                   </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Fries -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600"
+                            alt="Fries">
+
+                        <div class="card-body">
+
+                            <h4 class="card-title">French Fries</h4>
+
+                            <p class="card-text">
+                                Crispy and tasty fries.
+                            </p>
+
+                            <h5>₹99</h5>
+                            <button class="btn btn-dark mt-3"
+                             onclick="orderItem('French Fries',99)">
+                                   Order Now
+                                  </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Nachos -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?w=600"
+                            alt="Nachos">
+
+                        <div class="card-body">
+
+                            <h4 class="card-title">Cheesy Nachos</h4>
+
+                            <p class="card-text">
+                                Crispy nachos loaded with cheese.
+                            </p>
+
+                            <h5>₹159</h5>
+                            <button class="btn btn-dark mt-3"
+                             onclick="orderItem('Nachos',159)">
+                                      Order Now
+                               </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- JavaScript -->
+<script>
+
+function orderItem(item, price){
+
+    var orders = JSON.parse(localStorage.getItem("orders")) || [];
+
+    orders.push({
+        name: item,
+        price: price,
+        status: "Preparing"
+    });
+
+    localStorage.setItem("orders", JSON.stringify(orders));
+
+    alert(item + " ordered successfully!");
+
+}
+
+</script>
+</body>
+
+</html>
